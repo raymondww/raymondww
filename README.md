@@ -15,7 +15,7 @@
 
 ## About Me
 
-I am passionate about ML/RL, computer vision, and the intersection of AI and the physical world. Always building something.
+ML/RL, computer vision, and the intersection of AI and the physical world. Always building something.
 
 - Previously: Data Scientist II @ JLL
 - Current: Building...
